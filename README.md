@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Vineet 👋
 
-<!--
-**V1n33tLabs/V1n33tLabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Welcome to V1n33t Labs.
 
-Here are some ideas to get you started:
+A little corner of the internet where ideas turn into experiments, and experiments turn into things worth building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in technology, product design, and finding creative ways to bring concepts to life.
+
+### What I'm exploring
+
+- 💡 Product thinking & design
+- 🧪 Software experiments
+- 🤖 AI-assisted development
+- 📱 Apps & digital experiences
+- 🌐 Open-source projects
+
+### Current projects
+
+- **Vallet** — A Valorant companion project.
+- **Vantage** — A revival of the Recon Bolt project.
+
+---
+
+*Think differently. Experiment endlessly. Build something meaningful.*
