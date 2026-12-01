@@ -1,13 +1,9 @@
 
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171D29,50:514477,100:273C65&height=200&section=header&text=V1n33t%20Labs&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Ideas%20%7C%20Experiments%20%7C%20Technology&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171D29,50:514477,100:273C65&height=160&section=header&text=V1n33t%20Labs&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Ideas%20%7C%20Experiments%20%7C%20Technology&descAlignY=65&descSize=14" width="100%" />
 
-# Hey, I'm Vineet 👋
-
-### Turning ideas into things that work.
+### Building ideas into things that work.
 
 Exploring technology, product design and AI-assisted development.
 
@@ -17,114 +13,33 @@ Exploring technology, product design and AI-assisted development.
 
 ---
 
-## 🧑‍💻 About Me
+## 🚀 Projects
 
-I'm an independent tech enthusiast interested in how ideas become real products.
-
-I enjoy exploring concepts, understanding how systems work, thinking through product experiences and bringing ideas to life with modern development tools.
-
-- 🔭 Working on personal software projects
-- 🧪 Exploring new technologies and ideas
-- 🤖 Interested in AI-assisted development
-- 🎨 Interested in product design and user experiences
-- 🌱 Always learning something new
-
----
-
-## 🚀 Featured Projects
-
-### 🎮 [Valet](https://github.com/V1n33tLabs/Assist-Lite)
-
-**A Riot Games account management application.**
-
-A modern Windows application built around managing and switching between multiple Riot Games accounts.
-
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-<img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=black" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-
-[↗ Explore Valet](https://github.com/V1n33tLabs/Assist-Lite)
-
----
-
-### 📱 [Vantage](https://github.com/V1n33tLabs/recon-bolt-revived)
-
-**Recon Bolt — Revived.**
-
-A revival of the discontinued VALORANT companion app, bringing its experience back to life with modern iOS development.
-
-<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
-<img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-
-[↗ Explore Vantage](https://github.com/V1n33tLabs/recon-bolt-revived)
-
----
+| Project | Description | Stack |
+|---|---|---|
+| [Valet](https://github.com/V1n33tLabs/Assist-Lite) | Riot Games account manager | Rust · Tauri · React |
+| [Vantage](https://github.com/V1n33tLabs/recon-bolt-revived) | VALORANT companion app revival | Swift · SwiftUI |
 
 ## 🛠️ Technologies & Tools
 
-**Languages**
+**Languages:** Python (Basic), Swift, Rust, TypeScript
 
-<img src="https://img.shields.io/badge/Python-Basic-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Swift-Project_Experience-F05138?style=flat-square&logo=swift&logoColor=white" />
-<img src="https://img.shields.io/badge/Rust-Project_Experience-000000?style=flat-square&logo=rust&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-Project_Experience-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+**Frameworks:** SwiftUI, React, Tauri, Tailwind CSS
 
-**Frameworks & Development**
-
-<img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=black" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-
-**Tools & Workflow**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" />
-<img src="https://img.shields.io/badge/AI_Assisted_Development-8B5CF6?style=flat-square" />
+**Tools:** Git, GitHub, Xcode, AI-assisted development
 
 ---
 
-## 📊 GitHub Overview
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=V1n33tLabs&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🔍 Currently Exploring
-
-- AI-assisted software development
-- Product design and development
-- iOS application development
-- Open-source projects
-- New ideas worth experimenting with
-
----
-
-## 🌐 Connect With Me
+## 🌐 Connect
 
 <div align="center">
 
 <a href="https://discord.com/users/757225983236505650">
-<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-### Think differently. Experiment endlessly. Build something meaningful.
-
-**Thanks for stopping by! 👋**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:273C65,50:514477,100:171D29&height=100&section=footer" width="100%" />
+*Think differently. Experiment endlessly. Build something meaningful.*
 
 </div>
