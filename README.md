@@ -2,13 +2,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111318,50:8F252D,100:E5484D&height=160&section=header&text=V1n33t%20Labs&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Ideas%20%7C%20Experiments%20%7C%20Technology&descAlignY=65&descSize=14" width="100%" />
-
-### Building ideas into things that work.
-
-*Always experimenting, always building.*
-
-</div>
-
 ---
 
 ## 🚀 Projects
