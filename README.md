@@ -3,12 +3,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:171D29,50:514477,100:273C65&height=160&section=header&text=V1n33t%20Labs&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Ideas%20%7C%20Experiments%20%7C%20Technology&descAlignY=65&descSize=14" width="100%" />
 
-### Building ideas into things that work.
-
-Exploring technology, product design and AI-assisted development.
-
-*Always experimenting, always building.*
-
 </div>
 
 ---
