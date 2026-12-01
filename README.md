@@ -38,7 +38,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=V1n33tLabs&show_icons=true&hide_border=true&bg_color=111318&title_color=E5484D&icon_color=E5484D&text_color=E9E9EC&ring_color=E5484D" />
+<img height="165" src="./profile/stats.svg" alt="GitHub Statistics" />
 
 <img height="165" src="https://streak-stats.demolab.com?user=V1n33tLabs&hide_border=true&background=111318&ring=E5484D&fire=E5484D&currStreakLabel=E5484D&sideLabels=E9E9EC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777E8B" />
 
